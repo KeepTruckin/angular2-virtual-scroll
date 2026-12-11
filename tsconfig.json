@@ -1,33 +1,26 @@
 {
+  "compileOnSave": false,
   "compilerOptions": {
-    "target": "es5",
-    "module": "commonjs",
+    "baseUrl": "./",
+    "outDir": "./dist",
+    "target": "ES2022",
+    "module": "ES2022",
     "moduleResolution": "node",
-    "emitDecoratorMetadata": true,
+    "lib": ["ES2022", "dom"],
+    "declaration": true,
+    "sourceMap": true,
     "experimentalDecorators": true,
     "allowSyntheticDefaultImports": true,
-    "sourceMap": true,
-    "declaration": true,
+    "useDefineForClassFields": false,
+    "importHelpers": true,
+    "strict": false,
     "strictNullChecks": false,
-    "baseUrl": "./src",
-    "outDir": "./dist",
-    "lib": [
-      "dom",
-      "es6"
-    ],
-    "types": [
-      "node"
-    ]
+    "skipLibCheck": true,
+    "types": []
   },
-  "exclude": [
-    "node_modules",
-    "demo",
-    "dist",
-    "compiled"
-  ],
-  "compileOnSave": false,
-  "buildOnSave": false,
   "angularCompilerOptions": {
-    "genDir": "compiled"
-  }
+    "strictTemplates": false,
+    "strictInjectionParameters": false
+  },
+  "include": ["src/**/*.ts"]
 }
