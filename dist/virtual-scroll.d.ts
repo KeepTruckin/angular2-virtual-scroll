@@ -1,4 +1,5 @@
 import { ElementRef, EventEmitter, NgZone, OnChanges, OnDestroy, OnInit, Renderer2, SimpleChanges } from '@angular/core';
+import * as i0 from "@angular/core";
 export interface ChangeEvent {
     start?: number;
     end?: number;
@@ -16,7 +17,8 @@ export declare class VirtualScrollComponent implements OnInit, OnChanges, OnDest
     scrollAnimationTime: number;
     private refreshHandler;
     private _parentScroll;
-    parentScroll: Element | Window;
+    set parentScroll(element: Element | Window);
+    get parentScroll(): Element | Window;
     update: EventEmitter<any[]>;
     viewPortItems: any[];
     change: EventEmitter<ChangeEvent>;
@@ -41,12 +43,17 @@ export declare class VirtualScrollComponent implements OnInit, OnChanges, OnDest
     ngOnChanges(changes: SimpleChanges): void;
     refresh(callback?: Function): void;
     scrollInto(item: any, scrollEndCallback?: Function, doRefresh?: boolean): void;
-    private addParentEventHandlers(parentScroll);
-    private removeParentEventHandlers();
-    private countItemsPerRow();
-    private getElementsOffset();
-    private calculateDimensions();
-    private calculateItems();
+    private addParentEventHandlers;
+    private removeParentEventHandlers;
+    private countItemsPerRow;
+    private getElementsOffset;
+    private calculateDimensions;
+    private calculateItems;
+    static ɵfac: i0.ɵɵFactoryDeclaration<VirtualScrollComponent, never>;
+    static ɵcmp: i0.ɵɵComponentDeclaration<VirtualScrollComponent, "virtual-scroll,[virtualScroll]", ["virtualScroll"], { "items": "items"; "scrollbarWidth": "scrollbarWidth"; "scrollbarHeight": "scrollbarHeight"; "childWidth": "childWidth"; "childHeight": "childHeight"; "bufferAmount": "bufferAmount"; "scrollAnimationTime": "scrollAnimationTime"; "parentScroll": "parentScroll"; }, { "update": "update"; "change": "change"; "start": "start"; "end": "end"; }, ["containerElementRef"], ["*"], false, never>;
 }
 export declare class VirtualScrollModule {
+    static ɵfac: i0.ɵɵFactoryDeclaration<VirtualScrollModule, never>;
+    static ɵmod: i0.ɵɵNgModuleDeclaration<VirtualScrollModule, [typeof VirtualScrollComponent], never, [typeof VirtualScrollComponent]>;
+    static ɵinj: i0.ɵɵInjectorDeclaration<VirtualScrollModule>;
 }

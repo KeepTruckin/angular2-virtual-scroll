@@ -15,7 +15,7 @@ import {
   ViewChild,
 } from '@angular/core';
 
-import * as $ from 'jquery';
+import $ from 'jquery';
 //import * as tween from '@tweenjs/tween.js'
 
 export interface ChangeEvent {
