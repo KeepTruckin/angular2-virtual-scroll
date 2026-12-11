@@ -1,6 +1,6 @@
 {
   "name": "angular2-virtual-scroll",
-  "version": "0.3.2",
+  "version": "0.4.0",
   "description": "Angular 2 module for virtual -infinite- list. Supports multi-column",
   "module": "dist/fesm2015/angular2-virtual-scroll.mjs",
   "es2020": "dist/fesm2020/angular2-virtual-scroll.mjs",
